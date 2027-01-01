@@ -240,10 +240,17 @@
   function load() {
     if (INDEX || LOADING) return;
     LOADING = true;
-    fetch('search-index.json', { cache: 'force-cache' })
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        INDEX = (d.records || []).map(function (r) {
+    Promise.all([
+      fetch('search-index.json', { cache: 'force-cache' }).then(function (r) { return r.json(); }),
+      fetch('search-index-claims.json', { cache: 'force-cache' }).then(function (r) { return r.json(); })
+        .catch(function () { return { records: [] }; })
+    ])
+      .then(function (files) {
+        var extra = files[1].records || [];
+        var seen = {};
+        extra.forEach(function (r) { seen[r.p] = 1; });
+        var all = (files[0].records || []).filter(function (r) { return !seen[r.p]; }).concat(extra);
+        INDEX = all.map(function (r) {
           return { r: r, n: norm((r.h || '') + ' ' + (r.x || '') + ' ' + (r.t || '') + ' ' + (r.s || '')) };
         });
         LOADING = false;
