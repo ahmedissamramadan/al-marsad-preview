@@ -26,12 +26,55 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var e=document.querySelectorAll('.reveal');for(var i=0;i<e.length;i++){e[i].classList.add('is-in')}},3000);</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="print.css" media="print">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script src="site.js" defer></script>
+<style>
+/* ===== وضع القراءة: صفحة المنهج ===== */
+.reading{max-width:724px;margin-inline:auto;padding:0 30px}
+.reading .prose,.reading .steps p,.reading dd{
+  font-family:'Amiri','Noto Naskh Arabic','IBM Plex Sans Arabic',serif;
+  font-size:19px;line-height:1.95;color:var(--ink);
+  max-width:660px;letter-spacing:0}
+.reading .sent{display:block;margin:0 0 .42em}
+.reading .sent:last-child{margin-bottom:0}
+.reading .prose{margin:0 0 1.7em}
+.reading .prose:last-child{margin-bottom:0}
+.reading .hl{background:color-mix(in oklab,var(--red) 18%,transparent);color:inherit;padding:.02em .14em;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.reading .section{padding:76px 0}
+.reading .section:first-child{padding-top:44px}
+.reading .section__head{margin:0 0 36px}
+.reading .section__head h2{font-size:34px}
+.reading .steps li{padding:30px 0;grid-template-columns:52px 1fr;gap:20px}
+.reading .steps h3{font-size:23px;margin:0 0 16px;line-height:1.5}
+.reading .defs .def{padding:28px 0;grid-template-columns:230px 1fr;gap:6px 30px}
+.reading .defs dt{font-size:17px;line-height:1.7;font-weight:700}
+.reading .defs dd{font-size:18.5px;line-height:1.95}
+.reading .page-head__lead{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:21px;line-height:1.9;max-width:660px}
+.reading h1{font-size:64px;line-height:1.1}
+@media (max-width:900px){
+  .reading{padding:0 22px}
+  .reading .section{padding:56px 0}
+  .reading .section__head h2{font-size:28px}
+  .reading .steps li{grid-template-columns:40px 1fr;gap:14px}
+  .reading .defs .def{grid-template-columns:1fr;gap:4px}
+  .reading h1{font-size:44px}
+}
+[data-theme="dark"] .reading .hl{background:color-mix(in oklab,var(--red) 30%,transparent)}
+@media (max-width:700px){
+  .reading .page-head{padding-top:26px}
+  .reading .prose,.reading .steps p,.reading dd{font-size:18px;line-height:1.92}
+  .reading .defs dd{font-size:17.5px}
+  .reading .section{padding:44px 0}
+  .reading .section__head{margin-bottom:26px}
+  .reading .section__head h2{font-size:25px}
+  .reading h1{font-size:36px}
+  .reading .page-head__lead{font-size:19px}
+}
+</style>
 </head>
 <body id="top">
 
@@ -84,7 +127,7 @@
   </div>
 </div>
 
-<div class="container page-body">
+<div class="container page-body reading">
 
   <section class="section">
     <div class="section__head"><h2>الأسئلة الثلاثة</h2><span class="section__num">01 §</span></div>
@@ -92,19 +135,32 @@
       <li>
         <div>
           <h3>هل قالها؟</h3>
-          <p>الشرط الأول أن يوجد نص منشور بالحرف، أو تسجيل مسموع موثق بتوقيته ورابطه. ولا تُنسب إلى أحد دعوى بلا أحدهما. وإن لم يوجد نص، فالدعوى تُقيَّم كما تُتداول في المنشورات والمناظرات، ويُقال في الملف صراحةً إنها بلا نص.</p>
+          <p>
+          <span class="sent">الشرط الأول أن يوجد <mark class="hl">نص منشور بالحرف</mark>، أو تسجيل مسموع موثق بتوقيته ورابطه.</span>
+          <span class="sent">ولا تُنسب إلى أحد دعوى بلا أحدهما.</span>
+          <span class="sent">وإن لم يوجد نص، فالدعوى تُقيَّم كما تُتداول في المنشورات والمناظرات، ويُقال في الملف صراحةً إنها بلا نص.</span>
+        </p>
         </div>
       </li>
       <li>
         <div>
           <h3>هل نقل مصدره؟</h3>
-          <p>الشرط الثاني أن يُفتح المصدر المسمى نفسه. يُقارن اللفظ باللفظ، والرقم بالرقم، والموضع بالموضع. أكثر ما يسقط في هذا الباب لا يحتاج تخصصًا علميًا، بل ورقة تُفتح وصفحة تُقرأ. وإذا كانت الإحالة دقيقة والنص غائبًا، فذلك أخطر من إحالة غامضة.</p>
+          <p>
+          <span class="sent">الشرط الثاني أن <mark class="hl">يُفتح المصدر</mark> المسمى نفسه.</span>
+          <span class="sent">يُقارن اللفظ باللفظ، والرقم بالرقم، والموضع بالموضع.</span>
+          <span class="sent">أكثر ما يسقط في هذا الباب لا يحتاج تخصصًا علميًا، بل ورقة تُفتح وصفحة تُقرأ.</span>
+          <span class="sent">وإذا كانت الإحالة دقيقة والنص غائبًا، فذلك أخطر من إحالة غامضة.</span>
+        </p>
         </div>
       </li>
       <li>
         <div>
           <h3>هل تلزم الدلالة؟</h3>
-          <p>الشرط الثالث أن تلزم الدعوى العلمية من اللفظ. اللفظ قد يحتمل المعنى، والسؤال هل يحتمله على وجه يجعله دليلًا. الاحتمال اللغوي وحده ليس إثباتًا، وإضافة المعنى إلى النص هي موضع الحكم لا موضع الإنكار.</p>
+          <p>
+          <span class="sent">الشرط الثالث أن <mark class="hl">تلزم الدعوى</mark> العلمية من اللفظ.</span>
+          <span class="sent">اللفظ قد يحتمل المعنى، والسؤال هل يحتمله على وجه يجعله دليلًا.</span>
+          <span class="sent">الاحتمال اللغوي وحده ليس إثباتًا، وإضافة المعنى إلى النص هي موضع الحكم لا موضع الإنكار.</span>
+        </p>
         </div>
       </li>
     </ol>
@@ -112,33 +168,53 @@
 
   <section class="section">
     <div class="section__head"><h2>درجات الإثبات</h2><span class="section__num">02 §</span></div>
-    <p class="prose">الدرجة هنا تصف نوع المصدر لا قوة الدعوى: نصّ منشور، أو وصف فيديو، أو لا نص. وهي التي تحدد ما يجوز أن يُقال في البند. ولا يُحكم على النقل بلا نص. والملف المنشور لا يحمل «درجة ثقة» لكل بند، لأن الدرجة المنخفضة تترك في الملف دعوى لا يستطيع أحد التحقق منها: ما لم يستوفِ الشرط يُخرج، ولا تُخفَّض درجته.</p>
+    <p class="prose">
+          <span class="sent">الدرجة هنا تصف <mark class="hl">نوع المصدر</mark> لا قوة الدعوى: نصّ منشور، أو وصف فيديو، أو لا نص.</span>
+          <span class="sent">وهي التي تحدد ما يجوز أن يُقال في البند.</span>
+          <span class="sent">ولا يُحكم على النقل بلا نص.</span>
+          <span class="sent">والملف المنشور لا يحمل «درجة ثقة» لكل بند، لأن الدرجة المنخفضة تترك في الملف دعوى لا يستطيع أحد التحقق منها: ما لم يستوفِ الشرط يُخرج، ولا تُخفَّض درجته.</span>
+        </p>
     <ol class="triad" style="margin-top:28px">
       <li>
         <span class="triad__n">الدرجة الأولى</span>
         <h3>نص منشور</h3>
-        <p>اللفظ مكتوب في كتاب أو مقال أو منشور، ويُنقد نصه وإحالاته بالحرف. هذه الدرجة وحدها تسمح بالحكم على أمانة النقل.</p>
+        <p>
+          <span class="sent">اللفظ مكتوب في كتاب أو مقال أو منشور، <mark class="hl">ويُنقد نصه وإحالاته بالحرف</mark>.</span>
+          <span class="sent">هذه الدرجة وحدها تسمح بالحكم على أمانة النقل.</span>
+        </p>
       </li>
       <li>
         <span class="triad__n">الدرجة الثانية</span>
         <h3>وصف فيديو</h3>
-        <p>المضمون موثق برابط وتوقيت، لكن اللفظ تفريغ آلي أو صياغة ناقلة. تُنسب الدعوى بالمعنى، ولا يُنسب إليه لفظ عربي بالحرف.</p>
+        <p>
+          <span class="sent">المضمون موثق برابط وتوقيت، لكن اللفظ <mark class="hl">تفريغ آلي</mark> أو صياغة ناقلة.</span>
+          <span class="sent">تُنسب الدعوى بالمعنى، ولا يُنسب إليه لفظ عربي بالحرف.</span>
+        </p>
       </li>
       <li>
         <span class="triad__n">الدرجة الثالثة</span>
         <h3>لا نص</h3>
-        <p>لا نص ولا نقل موثوق. لا تُنسب الدعوى إلى أحد، وتُقيَّم كما تُتداول، ويُذكر في الملف أنها بلا نص، ولا يُبنى عليها حكم في النقل.</p>
+        <p>
+          <span class="sent">لا نص ولا نقل موثوق.</span>
+          <span class="sent">لا تُنسب الدعوى إلى أحد، وتُقيَّم كما تُتداول، ويُذكر في الملف أنها <mark class="hl">بلا نص</mark>، ولا يُبنى عليها حكم في النقل.</span>
+        </p>
       </li>
     </ol>
   </section>
 
   <section class="section">
     <div class="section__head"><h2>تصنيفات الحكم</h2><span class="section__num">03 §</span></div>
-    <p class="prose">ثمانية تصنيفات، ويُختار لكل بند واحد منها. التصنيف يصف الخلل في الادعاء أو في نقله، ولا يصف صاحبه.</p>
+    <p class="prose">
+          <span class="sent">ثمانية تصنيفات، ويُختار لكل بند واحد منها.</span>
+          <span class="sent">التصنيف يصف الخلل في الادعاء أو في نقله، ولا يصف صاحبه.</span>
+        </p>
     <dl class="defs" style="margin-top:26px">
       <div class="def">
         <dt>خطأ مادي</dt>
-        <dd>رقم أو نسبة أو ترتيب يخالف المصدر الذي يُستشهد به. يُفحص بفتح المصدر، لا بالخبرة العلمية.</dd>
+        <dd>
+          <span class="sent">رقم أو نسبة أو ترتيب <mark class="hl">يخالف المصدر</mark> الذي يُستشهد به.</span>
+          <span class="sent">يُفحص بفتح المصدر، لا بالخبرة العلمية.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>حذف يغيّر المعنى</dt>
@@ -146,15 +222,24 @@
       </div>
       <div class="def">
         <dt>اقتباس لا وجود له</dt>
-        <dd>عبارة تُنسب بالحرف إلى متن لا يحتويها. أخطر الأنواع، لأن الإحالة تكون دقيقة، فيثق القارئ بما ليس في المصدر.</dd>
+        <dd>
+          <span class="sent">عبارة تُنسب بالحرف إلى متن <mark class="hl">لا يحتويها</mark>.</span>
+          <span class="sent">أخطر الأنواع، لأن الإحالة تكون دقيقة، فيثق القارئ بما ليس في المصدر.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>تحميل في دلالة النص</dt>
-        <dd>اللفظ يحتمل المعنى، والدعوى العلمية لا تلزمه. الإشكال في الدلالة المضافة، لا في اللفظ نفسه.</dd>
+        <dd>
+          <span class="sent">اللفظ يحتمل المعنى، والدعوى العلمية لا تلزمه.</span>
+          <span class="sent">الإشكال في <mark class="hl">الدلالة المضافة</mark>، لا في اللفظ نفسه.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>إحالة إلى غير موضعها</dt>
-        <dd>الإحالة تشير إلى كتاب أو مقال أو فصل، والعبارة ليست فيه. وهذا عيب في الإسناد وحده، ولا يقول شيئًا في صحة الرأي نفسه من عدمها.</dd>
+        <dd>
+          <span class="sent">الإحالة تشير إلى كتاب أو مقال أو فصل، والعبارة ليست فيه.</span>
+          <span class="sent">وهذا <mark class="hl">عيب في الإسناد</mark> وحده، ولا يقول شيئًا في صحة الرأي نفسه من عدمها.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>اختيار انتقائي</dt>
@@ -162,11 +247,17 @@
       </div>
       <div class="def">
         <dt>علم متغير</dt>
-        <dd>دعوى تُبنى على وصف علمي قابل للتغير، فيسقط الحكم بسقوط الوصف لا بسقوط النص. ولهذا يُفصل بين ما يقوله النص وما يقوله العلم اليوم.</dd>
+        <dd>
+          <span class="sent">دعوى تُبنى على وصف علمي <mark class="hl">قابل للتغير</mark>، فيسقط الحكم بسقوط الوصف لا بسقوط النص.</span>
+          <span class="sent">ولهذا يُفصل بين ما يقوله النص وما يقوله العلم اليوم.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>لا إشكال</dt>
-        <dd>الدعوى توافق النص ولا تحميل فيها. تُذكر كما تُذكر الأخطاء، لأن الملف يقيس أمانة النقل لا يبني حكمًا مسبقًا.</dd>
+        <dd>
+          <span class="sent">الدعوى <mark class="hl">توافق النص</mark> ولا تحميل فيها.</span>
+          <span class="sent">تُذكر كما تُذكر الأخطاء، لأن الملف يقيس أمانة النقل لا يبني حكمًا مسبقًا.</span>
+        </dd>
       </div>
     </dl>
   </section>
@@ -176,22 +267,35 @@
     <dl class="defs">
       <div class="def">
         <dt>لا نسبة نية</dt>
-        <dd>لا نقول إن أحدًا تعمّد. الحكم على ما نُشر، لا على ما في النفس، ولا يوجد في ملفاتنا ما يقيس القصد.</dd>
+        <dd>
+          <span class="sent">لا نقول إن أحدًا تعمّد.</span>
+          <span class="sent"><mark class="hl">الحكم على ما نُشر</mark>، لا على ما في النفس، ولا يوجد في ملفاتنا ما يقيس القصد.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>لا وصف شخصي</dt>
-        <dd>لا نقد للشكل ولا للأسلوب ولا للانتماء. الوصف الشخصي يُضعف الحجة ولا يثبت شيئًا، ويصرف القارئ عن السؤال الذي جاء من أجله.</dd>
+        <dd>
+          <span class="sent">لا نقد للشكل ولا للأسلوب ولا للانتماء.</span>
+          <span class="sent">الوصف الشخصي <mark class="hl">يُضعف الحجة</mark> ولا يثبت شيئًا، ويصرف القارئ عن السؤال الذي جاء من أجله.</span>
+        </dd>
       </div>
       <div class="def">
         <dt>الحكم على الادعاء لا على الشخص</dt>
-        <dd>الدعوى تُقاس بمصدرها. والشخص يُترك لما يقوله في موضعه، وله حق الرد في الملف نفسه.</dd>
+        <dd>
+          <span class="sent">الدعوى تُقاس <mark class="hl">بمصدرها</mark>.</span>
+          <span class="sent">والشخص يُترك لما يقوله في موضعه، وله حق الرد في الملف نفسه.</span>
+        </dd>
       </div>
     </dl>
   </section>
 
   <section class="section">
     <div class="section__head"><h2>خطأ في ملفاتنا</h2><span class="section__num">05 §</span></div>
-    <p class="prose">الملف ليس حكمًا نهائيًا، والخطأ فيه وارد كغيره. وإذا ظهر خطأ في ملف من ملفاتنا، يُصحح في موضعه وبنفس الحجم، ويُذكر في سجل التصحيحات ما كان مكتوبًا وما صار إليه وتاريخ التعديل. ولا يُحذف شيء بصمت، ولا يُنقل التصحيح إلى صفحة فرعية أو حاشية صغيرة.</p>
+    <p class="prose">
+          <span class="sent">الملف ليس حكمًا نهائيًا، والخطأ فيه وارد كغيره.</span>
+          <span class="sent">وإذا ظهر خطأ في ملف من ملفاتنا، <mark class="hl">يُصحح في موضعه</mark> وبنفس الحجم، ويُذكر في سجل التصحيحات ما كان مكتوبًا وما صار إليه وتاريخ التعديل.</span>
+          <span class="sent">ولا يُحذف شيء بصمت، ولا يُنقل التصحيح إلى صفحة فرعية أو حاشية صغيرة.</span>
+        </p>
     <div class="statement" style="margin-top:26px">
       <p>التصحيح يُنشر في نفس المكان، وبنفس الحجم.</p>
       <p><a href="tasheeh.html">سياسة التصحيح وحق الرد</a></p>
@@ -202,7 +306,7 @@
     <div class="section__head"><h2>بوابة التحرير</h2><span class="section__num">٠٦ §</span></div>
     <p class="prose">الشروط التي يمر بها كل مدخل قبل النشر، مكتوبةً كقائمة معلنة قابلة للفحص، في صفحة واحدة بدلًا من أن تكون موزعة على المنهج.</p>
     <div class="statement" style="margin-top:26px">
-      <p>عشرة شروط، ولو شرط واحد سقط المدخل ما بينشرش.</p>
+      <p>عشرة شروط، ولو سقط شرط واحد لم يُنشر المدخل.</p>
       <p><a class="btn btn--primary" href="shurut.html">بوابة التحرير</a></p>
     </div>
   </section>
