@@ -117,6 +117,14 @@
 .figgrid .fig{margin:0}
 @media (max-width:700px){.fig{margin:26px 0}.fig__frame{padding:7px}.figgrid{gap:18px}}
 @media (prefers-color-scheme:dark){.fig__frame{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}}
+</style><style>
+.ico{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;vertical-align:-4px;flex:0 0 auto}
+.ico .ico__svg{width:100%;height:100%;display:block}
+.ico .ico__d{display:none}
+[data-theme="dark"] .ico > .ico__svg{display:none}
+[data-theme="dark"] .ico > .ico__d{display:inline-flex;width:100%;height:100%}
+.ico--lg{width:32px;height:32px;vertical-align:-6px;margin-inline-end:10px}
+h1 .ico--lg{vertical-align:middle}
 </style>
 </head>
 <body id="top">
@@ -167,7 +175,21 @@
 <div class="container reading">
   <div class="page-head">
     <p class="eyebrow"><span>ديانة</span><span class="eyebrow__line" aria-hidden="true"></span></p>
-    <h1>الهندوسية</h1>
+    <h1><span class="ico ico--lg" aria-hidden="true"><svg class="ico__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="#090909" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>أوم</title>
+<path d="M10.0 3.0 C 10.4 4.5 11.4 5.9 12.8 6.5 C 13.7 6.9 14.6 6.7 15.3 6.3 C 16.8 5.5 17.8 4.3 18.3 3.0"/>
+<path d="M5.6 9.0 C 6.9 8.5 8.3 8.6 9.4 9.3 C 10.7 10.1 11.3 11.1 11.3 11.9 C 11.3 12.9 10.5 13.9 9.4 14.3 C 8.9 14.5 8.4 14.4 8.2 14.3"/>
+<path d="M2.0 13.8 C 2.4 15.6 4.6 17.9 6.9 19.2 C 8.4 20.0 9.9 20.3 10.9 20.0 C 11.6 19.8 11.6 18.6 11.6 17.6 C 11.6 16.6 11.6 16.0 12.2 15.5 C 13.2 14.7 14.4 14.2 15.6 13.4 C 16.6 12.7 17.2 11.6 18.2 11.0 C 19.4 10.3 21.0 10.6 21.5 11.9 C 22.1 13.4 21.3 15.4 19.9 16.3 C 18.8 17.0 17.2 17.4 15.8 17.2"/>
+<circle cx="14.7" cy="3.5" r="1.3" fill="#B70019" stroke="none"/>
+</svg>
+<span class="ico__d"><svg class="ico__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="#EBEBEB" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>أوم</title>
+<path d="M10.0 3.0 C 10.4 4.5 11.4 5.9 12.8 6.5 C 13.7 6.9 14.6 6.7 15.3 6.3 C 16.8 5.5 17.8 4.3 18.3 3.0"/>
+<path d="M5.6 9.0 C 6.9 8.5 8.3 8.6 9.4 9.3 C 10.7 10.1 11.3 11.1 11.3 11.9 C 11.3 12.9 10.5 13.9 9.4 14.3 C 8.9 14.5 8.4 14.4 8.2 14.3"/>
+<path d="M2.0 13.8 C 2.4 15.6 4.6 17.9 6.9 19.2 C 8.4 20.0 9.9 20.3 10.9 20.0 C 11.6 19.8 11.6 18.6 11.6 17.6 C 11.6 16.6 11.6 16.0 12.2 15.5 C 13.2 14.7 14.4 14.2 15.6 13.4 C 16.6 12.7 17.2 11.6 18.2 11.0 C 19.4 10.3 21.0 10.6 21.5 11.9 C 22.1 13.4 21.3 15.4 19.9 16.3 C 18.8 17.0 17.2 17.4 15.8 17.2"/>
+<circle cx="14.7" cy="3.5" r="1.3" fill="#F75D58" stroke="none"/>
+</svg>
+</span></span>الهندوسية</h1>
     <p class="page-head__lead">ملخص الصفحة وقائمة ادعاءاتها. كل ادعاء له صفحته ولينكه الثابت، وفيه الأسئلة الثلاثة والمصادر وسجل التصحيح.</p>
     <p class="page-head__meta">٦ ادعاءات · ٤ نصوص أساسية · آخر مراجعة: ١ يناير ٢٠٢٧</p>
   </div>
@@ -183,26 +205,7 @@
 
   <section class="section">
     <div class="section__head"><h2>صور</h2></div>
-    <div class="figgrid">
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1351/1800;max-width:660px">
-        <img src="hindu-nataraja.jpg" alt="تمثال برونزي لشيفا راقصًا داخل حلقة لهب، يرفع ساقًا ويداه في أوضاع رقص." width="1351" height="1800" loading="lazy" decoding="async">
-      </div>
-      <figcaption>شيفا سيد الرقص (ناتاراجا) · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/39329" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1350/1800;max-width:660px">
-        <img src="hindu-ganesha.jpg" alt="تمثال برونزي لغانيشا برأس فيل وبطن كبير وأربعة أذرع، واقف على قاعدة." width="1350" height="1800" loading="lazy" decoding="async">
-      </div>
-      <figcaption>غانيشا · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/37397" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1192/1356;max-width:660px">
-        <img src="hindu-rigveda-palmleaf.jpg" alt="قطعة من ورق نخيل داكن مكتوبة بخط شارادا الكشميري، خطوط أفقية دقيقة من التلف." width="1192" height="1356" loading="lazy" decoding="async">
-      </div>
-      <figcaption>مخطوط ريجفيدا على ورق النخيل، خط شارادا، كشمير · معهد بهانداركار للأبحاث الشرقية، بونه (عبر ويكيميديا كومنز) · CC0 (إهداء للملكية العامة). <a href="https://commons.wikimedia.org/wiki/File:Rigveda_palm_leaf,_Sanskrit_language,_Sharada_script,_Kashmir.jpg" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-    </div>
+    
   </section>
 
   <section class="section">
