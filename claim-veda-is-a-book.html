@@ -106,6 +106,17 @@
 .claimcard__s{display:block;font-size:16px;line-height:1.8;color:var(--ink-2);max-width:660px}
 .page-head__meta{margin:14px 0 0;font-size:13px;color:var(--ink-2)}
 @media (max-width:700px){.claimcard__t{font-size:19px}.claimq{font-size:19px;padding:16px 16px}.q3 h3{font-size:18px}}
+</style><style>
+.fig{margin:34px 0}
+.fig__frame{border:1px solid var(--hair);background:var(--surface-2);padding:10px;display:flex;
+  align-items:center;justify-content:center;margin:0}
+.fig__frame img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.fig figcaption{margin-top:10px;font-size:12.5px;line-height:1.75;color:var(--ink-2);max-width:660px}
+.fig figcaption a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+.figgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;margin:34px 0}
+.figgrid .fig{margin:0}
+@media (max-width:700px){.fig{margin:26px 0}.fig__frame{padding:7px}.figgrid{gap:18px}}
+@media (prefers-color-scheme:dark){.fig__frame{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}}
 </style>
 </head>
 <body id="top">
@@ -151,6 +162,7 @@
 
 <nav class="crumbs" aria-label="مسار الصفحة"><div class="container"><ol><li><a href="index.html">الرئيسية</a></li><li><a href="adyan.html">الديانات والمعتقدات</a></li><li><a href="hinduism.html">الهندوسية</a></li><li><span aria-current="page">ادعاء</span></li></ol></div></nav>
 
+<main class="main" id="content">
 
 <div class="container reading">
   <div class="page-head">
@@ -169,13 +181,19 @@
             <span class="sent">والحكم هنا على الصيغة نفسها، لا على قائلها.</span></p>
   </section>
 
+  <figure class="fig">
+      <div class="fig__frame" style="aspect-ratio:1100/1056;max-width:660px">
+        <img src="hindu-rigveda-ms2097.jpg" alt="صفحة مخطوط سنسكريتي بخط الديوناكري على ورق، أسطر منتظمة مع علامات لهجية حمراء." width="1100" height="1056" loading="lazy" decoding="async">
+      </div>
+      <figcaption>مخطوط ريجفيدا، مجموعة شوين، MS2097 · مجموعة مارتن شوين (عبر ويكيميديا كومنز) · ملكية عامة (Public domain). <a href="https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
+    </figure>
+
   <section class="section">
     <div class="section__head"><h2>الأسئلة الثلاثة</h2><span class="section__num">٠٢ §</span></div>
     <ol class="q3">
       <li><h3>هل قالها أحد بنص منشور؟</h3><p class="prose"><span class="sent">الصيغة تُنقل في التعريفات المختصرة، ولا نعرض لها نصًّا منشورًا بعينه.</span></p></li>
       <li><h3>هل نُقل مصدره كما هو؟</h3><p class="prose"><span class="sent">النسخة المنشورة التي تُفحص هنا هي ترجمة الريجفيدا، وهي نسخة مطبوعة لنص كان يُنقل بالسماع، والفرق بينهما هو موضع الحكم.</span></p></li>
-      <li><h3>هل تلزم الدلالة النص؟</h3><p class="prose"><span class="sent">خطأ.</span>
-            <span class="sent">الفيدا <span class="hl">مجموعة متون</span> تُنقل بالسماع في تقليد دقيق، وتُقرأ في سياقات محددة، ولا تُطبع وتُقرأ ككتاب واحد.</span>
+      <li><h3>هل تلزم الدلالة النص؟</h3><p class="prose"><span class="sent">خطأ. الفيدا <span class="hl">مجموعة متون</span> تُنقل بالسماع في تقليد دقيق، وتُقرأ في سياقات محددة، ولا تُطبع وتُقرأ ككتاب واحد.</span>
             <span class="sent">والعلاقة بها تختلف بحسب <span class="hl">الطبقة</span> والمنطقة.</span></p></li>
     </ol>
   </section>
@@ -188,7 +206,7 @@
   <section class="section">
     <div class="section__head"><h2>سجل التصحيح</h2><span class="section__num">٠٤ §</span></div>
     <ul class="log">
-      <li><b>١ يناير ٢٠٢٧</b> <span class="sent">لا تصحيح مسجل على هذا الادعاء.</span>
+      <li><span class="sent">لا تصحيح مسجل على هذا الادعاء.</span>
             <span class="sent">السطر يُضاف بتاريخه إذا ثبت خطأ في النقل أو في الحكم.</span></li>
     </ul>
     <p class="prose"><span class="sent">آخر مراجعة: ١ يناير ٢٠٢٧.</span></p>
@@ -198,6 +216,7 @@
     <p class="prose"><a class="btn" href="hinduism.html">← ارجع إلى الهندوسية</a></p>
   </section>
 </div>
+</main>
 
 </div>
 
