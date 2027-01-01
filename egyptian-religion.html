@@ -81,6 +81,17 @@
 }
 </style>
 </head><style>
+.fig{margin:34px 0}
+.fig__frame{border:1px solid var(--hair);background:var(--surface-2);padding:10px;display:flex;
+  align-items:center;justify-content:center;margin:0}
+.fig__frame img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.fig figcaption{margin-top:10px;font-size:12.5px;line-height:1.75;color:var(--ink-2);max-width:660px}
+.fig figcaption a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+.figgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;margin:34px 0}
+.figgrid .fig{margin:0}
+@media (max-width:700px){.fig{margin:26px 0}.fig__frame{padding:7px}.figgrid{gap:18px}}
+@media (prefers-color-scheme:dark){.fig__frame{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}}
+</style><style>
 .claimq{margin:0 0 1.4em;padding:20px 22px;border-inline-start:3px solid var(--red);background:var(--surface-2);
   font-family:'Amiri','Noto Naskh Arabic',serif;font-size:21px;line-height:1.85;max-width:660px}
 .q3{list-style:none;margin:0;padding:0;counter-reset:q}
@@ -151,6 +162,7 @@
 
 <nav class="crumbs" aria-label="مسار الصفحة"><div class="container"><ol><li><a href="index.html">الرئيسية</a></li><li><a href="kharita.html">الخريطة</a></li><li><a href="adyan.html">الديانات والمعتقدات</a></li><li><span aria-current="page">الديانة المصرية القديمة</span></li></ol></div></nav>
 
+<main class="main" id="content">
 
 <div class="container reading">
   <div class="page-head">
@@ -167,6 +179,36 @@
     <div class="section__head"><h2>ما هي، في سطرين</h2><span class="section__num">٠١ §</span></div>
     <p class="prose"><span class="sent">ديانة وادي النيل من عصر ما قبل الأسرات إلى اندثار المعابد في القرون الميلادية الأولى: عبادات محلية لآلهة لكل منها مركز وثالوث وكهنة، يربطها خيط واحد هو حفظ نظام العالم.</span></p>
     <p class="prose"><span class="sent">ليست دينًا واحدًا بكتاب واحد وعقيدة واحدة، بل مجموعة أنظمة لاهوتية تتعايش وتتنافس، يجمعها الملك والطقس والدفن، لا الإيمان الموحد.</span></p>
+  </section>
+
+  <section class="section">
+    <div class="section__head"><h2>صور</h2></div>
+    <div class="figgrid">
+<figure class="fig">
+      <div class="fig__frame" style="aspect-ratio:1800/1350;max-width:660px">
+        <img src="egypt-sphinx-hatshepsut.jpg" alt="تمثال أبو الهول من الجرانيت للملكة حتشبسوت، جسم أسد ورأس إنسان بغطاء الرأس الملكي، معروض على قاعدة سوداء." width="1800" height="1350" loading="lazy" decoding="async">
+      </div>
+      <figcaption>أبو الهول لحتشبسوت · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/544442" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
+    </figure>
+<figure class="fig">
+      <div class="fig__frame" style="aspect-ratio:1348/1800;max-width:660px">
+        <img src="egypt-temple-dendur.jpg" alt="معبد دندور الحجري داخل قاعة زجاجية في المتحف، بوابة وباحة وأعمدة، وأمامه حوض ماء." width="1348" height="1800" loading="lazy" decoding="async">
+      </div>
+      <figcaption>معبد دندور · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/547802" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
+    </figure>
+<figure class="fig">
+      <div class="fig__frame" style="aspect-ratio:1800/1336;max-width:660px">
+        <img src="egypt-book-of-dead-nauny.jpg" alt="بردية كتاب الموتى: مشهد وزن القلب، أنوبيس عند الميزان وتحوت يسجل، وأوزوريس جالسًا على اليمين، والآلهة مصورة في أعلى الصفحة." width="1800" height="1336" loading="lazy" decoding="async">
+      </div>
+      <figcaption>كتاب الموتى للمغنية ناوني · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/548344" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
+    </figure>
+<figure class="fig">
+      <div class="fig__frame" style="aspect-ratio:1294/1800;max-width:660px">
+        <img src="egypt-amun-statuette.jpg" alt="تمثال ذهبي صغير للإله آمون واقفًا، بتاج من الريشتين ورداء قصير." width="1294" height="1800" loading="lazy" decoding="async">
+      </div>
+      <figcaption>تمثال آمون · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/544874" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
+    </figure>
+    </div>
   </section>
 
   <section class="section">
@@ -248,6 +290,7 @@
     <p class="prose"><span class="sent">آخر مراجعة: ١ يناير ٢٠٢٧.</span></p>
   </section>
 </div>
+</main>
 
 </div>
 
