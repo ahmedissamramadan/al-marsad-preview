@@ -92,6 +92,14 @@
 @media (max-width:700px){.fig{margin:26px 0}.fig__frame{padding:7px}.figgrid{gap:18px}}
 @media (prefers-color-scheme:dark){.fig__frame{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}}
 </style><style>
+.ico{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;vertical-align:-4px;flex:0 0 auto}
+.ico .ico__svg{width:100%;height:100%;display:block}
+.ico .ico__d{display:none}
+[data-theme="dark"] .ico > .ico__svg{display:none}
+[data-theme="dark"] .ico > .ico__d{display:inline-flex;width:100%;height:100%}
+.ico--lg{width:32px;height:32px;vertical-align:-6px;margin-inline-end:10px}
+h1 .ico--lg{vertical-align:middle}
+</style><style>
 .claimq{margin:0 0 1.4em;padding:20px 22px;border-inline-start:3px solid var(--red);background:var(--surface-2);
   font-family:'Amiri','Noto Naskh Arabic',serif;font-size:21px;line-height:1.85;max-width:660px}
 .q3{list-style:none;margin:0;padding:0;counter-reset:q}
@@ -167,7 +175,19 @@
 <div class="container reading">
   <div class="page-head">
     <p class="eyebrow"><span>ديانة</span><span class="eyebrow__line" aria-hidden="true"></span></p>
-    <h1>الديانة المصرية القديمة</h1>
+    <h1><span class="ico ico--lg" aria-hidden="true"><svg class="ico__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="#090909" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>عنخ</title>
+<ellipse cx="12" cy="6.9" rx="3.9" ry="4.3"/>
+<line x1="12" y1="11.2" x2="12" y2="21.4"/>
+<line x1="3.9" y1="11.2" x2="20.1" y2="11.2" stroke="#B70019"/>
+</svg>
+<span class="ico__d"><svg class="ico__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="#EBEBEB" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>عنخ</title>
+<ellipse cx="12" cy="6.9" rx="3.9" ry="4.3"/>
+<line x1="12" y1="11.2" x2="12" y2="21.4"/>
+<line x1="3.9" y1="11.2" x2="20.1" y2="11.2" stroke="#F75D58"/>
+</svg>
+</span></span>الديانة المصرية القديمة</h1>
     <p class="page-head__lead">ملخص الصفحة وقائمة ادعاءاتها. كل ادعاء له صفحته ولينكه الثابت، وفيه الأسئلة الثلاثة والمصادر وسجل التصحيح.</p>
     <p class="page-head__meta">٥ ادعاءات · ٤ نصوص أساسية · آخر مراجعة: ١ يناير ٢٠٢٧</p>
   </div>
@@ -183,32 +203,7 @@
 
   <section class="section">
     <div class="section__head"><h2>صور</h2></div>
-    <div class="figgrid">
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1800/1350;max-width:660px">
-        <img src="egypt-sphinx-hatshepsut.jpg" alt="تمثال أبو الهول من الجرانيت للملكة حتشبسوت، جسم أسد ورأس إنسان بغطاء الرأس الملكي، معروض على قاعدة سوداء." width="1800" height="1350" loading="lazy" decoding="async">
-      </div>
-      <figcaption>أبو الهول لحتشبسوت · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/544442" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1348/1800;max-width:660px">
-        <img src="egypt-temple-dendur.jpg" alt="معبد دندور الحجري داخل قاعة زجاجية في المتحف، بوابة وباحة وأعمدة، وأمامه حوض ماء." width="1348" height="1800" loading="lazy" decoding="async">
-      </div>
-      <figcaption>معبد دندور · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/547802" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1800/1336;max-width:660px">
-        <img src="egypt-book-of-dead-nauny.jpg" alt="بردية كتاب الموتى: مشهد وزن القلب، أنوبيس عند الميزان وتحوت يسجل، وأوزوريس جالسًا على اليمين، والآلهة مصورة في أعلى الصفحة." width="1800" height="1336" loading="lazy" decoding="async">
-      </div>
-      <figcaption>كتاب الموتى للمغنية ناوني · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/548344" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-<figure class="fig">
-      <div class="fig__frame" style="aspect-ratio:1294/1800;max-width:660px">
-        <img src="egypt-amun-statuette.jpg" alt="تمثال ذهبي صغير للإله آمون واقفًا، بتاج من الريشتين ورداء قصير." width="1294" height="1800" loading="lazy" decoding="async">
-      </div>
-      <figcaption>تمثال آمون · المتحف المتروبوليتان للفنون، نيويورك · ملكية عامة (CC0)، Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/544874" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
-    </figure>
-    </div>
+    
   </section>
 
   <section class="section">
