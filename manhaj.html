@@ -53,8 +53,13 @@
 .reading .defs .def{padding:28px 0;grid-template-columns:230px 1fr;gap:6px 30px}
 .reading .defs dt{font-size:17px;line-height:1.7;font-weight:700}
 .reading .defs dd{font-size:18.5px;line-height:1.95}
-.reading .page-head__lead{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:21px;line-height:1.9;max-width:660px}
+.reading .page-head{padding:48px 0 0}
+.reading .page-head__lead{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:21px;line-height:1.9;max-width:660px;color:var(--ink-2)}
 .reading h1{font-size:64px;line-height:1.1}
+@media (min-width:901px){
+  .reading .steps li{display:block;position:relative}
+  .reading .steps li::before{position:absolute;top:32px;inset-inline-end:calc(100% + 20px);font-size:15px;line-height:1.7}
+}
 @media (max-width:900px){
   .reading{padding:0 22px}
   .reading .section{padding:56px 0}
@@ -63,7 +68,7 @@
   .reading .defs .def{grid-template-columns:1fr;gap:4px}
   .reading h1{font-size:44px}
 }
-[data-theme="dark"] .reading .hl{background:color-mix(in oklab,var(--red) 30%,transparent)}
+[data-theme="dark"] .reading .hl{background:color-mix(in oklab,var(--red) 14%,transparent);color:oklch(0.97 0 0)}
 @media (max-width:700px){
   .reading .page-head{padding-top:26px}
   .reading .prose,.reading .steps p,.reading dd{font-size:18px;line-height:1.92}
@@ -119,7 +124,7 @@
 
 <nav class="crumbs" aria-label="مسار الصفحة"><div class="container"><ol><li><a href="index.html">الرئيسية</a></li><li><span aria-current="page">المنهج</span></li></ol></div></nav>
 
-<div class="container">
+<div class="container reading">
   <div class="page-head">
     <p class="eyebrow"><span>كيف نعمل</span><span class="eyebrow__line" aria-hidden="true"></span></p>
     <h1>المنهج</h1>
