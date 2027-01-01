@@ -106,6 +106,17 @@
 .claimcard__s{display:block;font-size:16px;line-height:1.8;color:var(--ink-2);max-width:660px}
 .page-head__meta{margin:14px 0 0;font-size:13px;color:var(--ink-2)}
 @media (max-width:700px){.claimcard__t{font-size:19px}.claimq{font-size:19px;padding:16px 16px}.q3 h3{font-size:18px}}
+</style><style>
+.fig{margin:34px 0}
+.fig__frame{border:1px solid var(--hair);background:var(--surface-2);padding:10px;display:flex;
+  align-items:center;justify-content:center;margin:0}
+.fig__frame img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.fig figcaption{margin-top:10px;font-size:12.5px;line-height:1.75;color:var(--ink-2);max-width:660px}
+.fig figcaption a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+.figgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;margin:34px 0}
+.figgrid .fig{margin:0}
+@media (max-width:700px){.fig{margin:26px 0}.fig__frame{padding:7px}.figgrid{gap:18px}}
+@media (prefers-color-scheme:dark){.fig__frame{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}}
 </style>
 </head>
 <body id="top">
@@ -151,6 +162,7 @@
 
 <nav class="crumbs" aria-label="مسار الصفحة"><div class="container"><ol><li><a href="index.html">الرئيسية</a></li><li><a href="adyan.html">الديانات والمعتقدات</a></li><li><a href="zoroastrianism.html">الزرادشتية</a></li><li><span aria-current="page">ادعاء</span></li></ol></div></nav>
 
+<main class="main" id="content">
 
 <div class="container reading">
   <div class="page-head">
@@ -168,6 +180,13 @@
     <p class="prose"><span class="sent">هذه هي الصيغة التي نُقلت إلينا، ونقلناها بالحرف.</span>
             <span class="sent">والحكم هنا على الصيغة نفسها، لا على قائلها.</span></p>
   </section>
+
+  <figure class="fig">
+      <div class="fig__frame" style="aspect-ratio:1800/1350;max-width:660px">
+        <img src="zoro-fire-temple-yazd.jpg" alt="مبنى معبد النار في يزد بمبنى حجري وأعمدة وبركة ماء أمامه، وزوار في الصحن." width="1800" height="1350" loading="lazy" decoding="async">
+      </div>
+      <figcaption>معبد النار الزرادشتي في يزد · ويكيميديا كومنز (تصوير Arteen Arakel Lalabekyan) · CC BY 4.0. <a href="https://commons.wikimedia.org/wiki/File:Wiki_Loves_Monuments_2018_Iran_Yazd_Atash_Behram-1.jpg" target="_blank" rel="noopener noreferrer">صفحة القطعة</a></figcaption>
+    </figure>
 
   <section class="section">
     <div class="section__head"><h2>الأسئلة الثلاثة</h2><span class="section__num">٠٢ §</span></div>
@@ -199,6 +218,7 @@
     <p class="prose"><a class="btn" href="zoroastrianism.html">← ارجع إلى الزرادشتية</a></p>
   </section>
 </div>
+</main>
 
 </div>
 
