@@ -22,3 +22,35 @@
   .crumbs{font-size:12.5px;padding-top:2px}
   .brand{display:inline-flex;align-items:center;min-height:44px}
   .crumbs a,.crumbs [aria-current="page"]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.chapter p a[href]:not(.btn),.section p a[href]:not(.btn),.prose a[href],.limits a[href],.src-link,.chapter .claim__lead a[href],.chapter .claim__check a[href]{padding-block:12px;margin-block:-12px}.cards .card h3 a,.file-card h3 a{display:inline-flex;align-items:center;min-width:44px;min-height:44px}.file-card__actions .btn,.statement .btn{min-height:48px}.chnav a{min-height:44px;justify-content:center}.to-top{width:44px;height:44px;min-height:44px;min-width:44px}.mobile-bar a,.mobile-bar button{min-height:44px}.search .search__input{min-height:48px}.search .search__clear{min-height:44px;min-width:44px}.page-body p a[href]:not(.btn),.page-head p a[href],.page-body dd a[href]:not(.btn),.page-body li a[href]:not(.btn),.defs dd a[href]{padding-block:12px;margin-block:-12px}}@media (max-width:380px){.chapter,.section{scroll-margin-top:160px}.site-header .site-nav a{padding:0 6px;font-size:13px}.print-btn{display:none}.brand{font-size:16px}.tools{gap:4px}.site-nav a{padding:0 10px}}
+
+
+.crumbs{padding:10px 0 0;font-size:13px;color:var(--ink-2)}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}
+.crumbs li{display:flex;align-items:center;gap:8px}
+.crumbs li+li::before{content:"\2039";color:var(--ink-2);opacity:.55;font-size:15px;line-height:1}
+.crumbs a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent}
+.crumbs a:hover{color:var(--red);border-bottom-color:var(--red)}
+.crumbs [aria-current="page"]{color:var(--ink);font-weight:600}
+
+
+@media (max-width:700px){
+  .site-header__inner{height:auto;padding-block:6px 0;gap:4px 10px}
+  .tools{gap:6px}
+  .tool-group button{min-width:44px;min-height:44px;padding:0 6px;font-size:13px}
+  .fontsize{padding:0}
+  .fontsize__pct{display:none}
+  .themes button{min-width:44px;min-height:44px;padding:0}
+  .print-btn{min-width:44px;min-height:44px;padding:0;justify-content:center}
+  .print-btn span{display:none}
+  .site-header .site-nav{gap:0;padding:2px 0;justify-content:space-between;overflow:visible;flex:0 0 auto}
+  .site-header .site-nav .nav-x{display:none}
+  .site-header .site-nav a{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 8px;font-size:13.5px;white-space:nowrap}
+  .chapter,.section{scroll-margin-top:112px}
+  .kmap__title a,.kmap__list li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  .kmap__link a{display:inline-flex;align-items:center;min-height:44px}
+  .crumbs{font-size:12.5px;padding-top:2px}
+  .brand{display:inline-flex;align-items:center;min-height:44px}
+  .crumbs a,.crumbs [aria-current="page"]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.chapter p a[href]:not(.btn),.section p a[href]:not(.btn),.prose a[href],.limits a[href],.src-link,.chapter .claim__lead a[href],.chapter .claim__check a[href]{padding-block:12px;margin-block:-12px}.cards .card h3 a,.file-card h3 a{display:inline-flex;align-items:center;min-width:44px;min-height:44px}.file-card__actions .btn,.statement .btn{min-height:48px}.chnav a{min-height:44px;justify-content:center}.to-top{width:44px;height:44px;min-height:44px;min-width:44px}.mobile-bar a,.mobile-bar button{min-height:44px}.search .search__input{min-height:48px}.search .search__clear{min-height:44px;min-width:44px}.page-body p a[href]:not(.btn),.page-head p a[href],.page-body dd a[href]:not(.btn),.page-body li a[href]:not(.btn),.defs dd a[href]{padding-block:12px;margin-block:-12px}}@media (max-width:380px){.chapter,.section{scroll-margin-top:160px}.site-header .site-nav a{padding:0 6px;font-size:13px}.print-btn{display:none}.brand{font-size:16px}.tools{gap:4px}.site-nav a{padding:0 10px}}
+.startline{max-width:var(--container);margin:0 auto;padding:8px 20px 0;font-size:12.5px;line-height:1.7;color:var(--ink-2)}
+.startline a{color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
+.startline a:hover{color:var(--red)}
